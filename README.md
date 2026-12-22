@@ -14,7 +14,7 @@ Hi, I am Hiya. I'm a B.Tech IT student at IGDTUW, Delhi (2024-2028).
 
 I got hooked on the gap between 'the code works' and 'the code is fast': cache behavior, memory, and everything that quietly makes programs slow. Right now I am moving into **Systems for ML**. I'm still figuring a lot of it out, and that's the fun part.
 
-Find our more about me @ [my portfolio] (https://hiya-trehan.vercel.app/)
+Find our more about me @ [my portfolio](https://hiya-trehan.vercel.app/)
 
 ---
 
