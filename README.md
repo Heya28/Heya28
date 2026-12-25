@@ -71,10 +71,6 @@ Across 4 attacker and 5 victim models, MEF hit a **38.89% breach rate**, **9.7 p
 Always happy to chat about systems, performance or ML infrastructure. I am also looking for internships in this space, so feel free to reach out.
 
 <div align="center">
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=Heya28&label=Profile+views&color=2c5364&style=for-the-badge" alt="Profile views" />
-<br>
 
 <a href="https://linkedin.com/in/hiya-trehan-2127a4317"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:hiyatrehan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
